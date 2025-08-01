@@ -1,0 +1,45 @@
+
+.navbar {
+  background-color: #FFFFFF; 
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.logo img {
+  width: 50px;
+  height: 65px;
+}
+
+.inputs {
+  display: flex;
+  gap: 20px; 
+}
+
+.inputs a {
+  color: #484545;
+  text-decoration: none; 
+  font-size: 16px;
+  transition: color 0.3s ease;
+  padding: 5px 8px;
+  border-radius: 5px;
+}
+
+.inputs a:hover {
+  color: #3E31FA; 
+  background-color: #ffffff22;
+}
+
